@@ -1,0 +1,10 @@
+{
+  "watch_list": "watchlist.md",
+  "baseline_days": 28,
+  "window_days": 7,
+  "reels_per_creator": 30,
+  "apify_cap_usd": 1.0,
+  "top": 30,
+  "max_per_creator": 3,
+  "board_size": 20
+}
